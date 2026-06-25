@@ -1,10 +1,8 @@
-## Wassup, I'm Reesh! 👋
+## Heyyo, I'm Reesh! 👋
 
 <!-- Minimalist Social Icons -->
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-ffffff?style=flat-square&logo=linkedin&logoColor=black" alt="LinkedIn"/></a> &nbsp;
-  <a href="https://iamreesh1116.github.io" target="_blank"><img src="https://img.shields.io/badge/-Website-ffffff?style=flat-square&logo=google-chrome&logoColor=black" alt="Website"/></a> &nbsp;
-  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/-Email-ffffff?style=flat-square&logo=gmail&logoColor=black" alt="Email"/></a>
+  <a href="mailto:eshan.win2@gmail.com"><img src="https://img.shields.io/badge/-Gmail-ffffff?style=flat-square&logo=gmail&logoColor=black" alt="Gmail"/></a>
 </p>
 
 ---
@@ -12,7 +10,7 @@
 ### 🟥 Latest Work & Deployments
 *   🌍 **[Carbon Footprint Tracker](https://github.com/iamreesh1116/carbon-footprint-tracker.github.io)** — An interactive app analyzing and tracking environmental impacts.
 *   🤖 **[UAE Banking Chatbot](https://github.com/iamreesh1116/uae-banking-chatbot)** — Front-end conversational agent built for localized financial queries.
-*   🌐 **[Personal Portfolio](https://github.com/iamreesh1116/iamreesh1116.github.io)** — Showcasing live system builds and production code.
+*   💻 **[Portfolio Repository](https://github.com/iamreesh1116/iamreesh1116.github.io)** — Source code and system architecture for my web deployments.
 
 ### Languages and Tools:
 <p align="left">
@@ -42,19 +40,4 @@
 ### 📊 GitHub Stats
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=iamreesh1116&show_icons=true&theme=dark&hide_border=false" alt="Reesh's GitHub Stats" width="420" />
-</p>## Hi there 👋
-
-<!--
-**iamreesh1116/iamreesh1116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
