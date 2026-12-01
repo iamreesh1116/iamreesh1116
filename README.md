@@ -8,9 +8,9 @@
 ---
 
 ### 🟥 Latest Work & Deployments
-*   🌍 **[Carbon Footprint Tracker](https://github.com/iamreesh1116/carbon-footprint-tracker.github.io)** — An interactive app analyzing and tracking environmental impacts.
+
 *   🤖 **[UAE Banking Chatbot](https://github.com/iamreesh1116/uae-banking-chatbot)** — Front-end conversational agent built for localized financial queries.
-*   💻 **[Portfolio Repository](https://github.com/iamreesh1116/iamreesh1116.github.io)** — Source code and system architecture for my web deployments.
+
 
 ### Languages and Tools:
 <p align="left">
