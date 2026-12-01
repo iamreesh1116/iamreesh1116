@@ -26,18 +26,5 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="35" height="35"/> &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="35" height="35"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-icon.svg" alt="Postman" width="35" height="35"/>
 </p>
 
----
-
-### Now Playing 🎧
-<!-- This widget pulls real-time music data dynamically -->
-[![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=YOUR_SPOTIFY_ACCOUNT_ID&cover_image=true&theme=novatorem)](https://open.spotify.com/user/YOUR_SPOTIFY_ACCOUNT_ID)
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamreesh1116&show_icons=true&theme=dark&hide_border=false" alt="Reesh's GitHub Stats" width="420" />
-</p>
